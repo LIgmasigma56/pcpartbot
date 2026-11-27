@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AM5 Upgrade Deal Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AM5 Upgrade Deal Tracker</h1>
+  <p class="subtitle">DDR5 32GB &middot; 9800X3D / 7900X3D-tier CPU &middot; matchande AM5-moderkort</p>
+  <p class="updated" id="updated-at">Laddar...</p>
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="deals">Priser</button>
+    <button class="tab-btn" data-tab="notifications">
+      Notiser <span class="badge" id="unread-badge" hidden>0</span>
+    </button>
+  </nav>
+</header>
+
+<main>
+  <section id="deals-view">
+    <div class="columns">
+      <div class="column" id="col-cpu">
+        <h2>CPU</h2>
+        <div class="cards"></div>
+      </div>
+      <div class="column" id="col-motherboard">
+        <h2>Moderkort</h2>
+        <div class="cards"></div>
+      </div>
+      <div class="column" id="col-ram">
+        <h2>RAM (DDR5 32GB)</h2>
+        <div class="cards"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notifications-view" hidden>
+    <div class="notifications-header">
+      <h2>Notiser</h2>
+      <button id="mark-all-read">Markera alla som lästa</button>
+    </div>
+    <div class="notifications-list"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Källor: Webhallen, Elgiganten, NetOnNet &middot; Uppdateras dagligen via GitHub Actions</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

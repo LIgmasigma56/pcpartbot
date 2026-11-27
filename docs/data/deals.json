@@ -1,0 +1,1241 @@
+{
+  "updated_at": "2026-11-27T20:44:35.084335+00:00",
+  "categories": {
+    "ram": [
+      {
+        "name": "Kingston Fury Beast DDR5 RGB 32GB 5600MHz (2x16GB) (KF556C36BBEAK2-32)",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/kingston-fury-beast-ddr5-rgb-32gb-5600mhz-2x16gb-kf556c36bbeak2-32/1027135.0/",
+        "price": 4490.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (1x32GB) / 4800Mhz / DDR5 / CL40 / CMSX32GX5M1A4800C40",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/395775",
+        "price": 5799.0,
+        "regular_price": 5799.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB DDR5 RAM 6000 MT/s CL38",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-rgb-32gb-ddr5-ram-6000-mts-cl38/1138421",
+        "price": 6499.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 5200Mhz / DDR5 / CL40 / CMK32GX5M2B5200C40",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/344125",
+        "price": 6590.0,
+        "regular_price": 6590.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 5600Mhz / DDR5 / CL40 / CMH32GX5M2B5600Z40",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/387870",
+        "price": 6590.0,
+        "regular_price": 6590.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance DDR5 5200MHz 32GB (2x16GB) CMK32GX5M2B5200C40",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-ddr5-5200mhz-32gb-2x16gb-cmk32gx5m2b5200c40/1023571.18457/",
+        "price": 6590.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (1x32GB) / 5600Mhz / DDR5 / CL48 / CMSX32GX5M1A5600C48",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/387859",
+        "price": 6599.0,
+        "regular_price": 6599.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB DDR5 RAM 6000 MT/s CL38",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-32gb-ddr5-ram-6000-mts-cl38/1143497",
+        "price": 6690.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / CMK32GX5M2E6000Z36",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/368149",
+        "price": 6990.0,
+        "regular_price": 6990.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance DDR5 6000Mhz 32GB (2x16GB) CL36 CMK32GX5M2E6000Z36",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-ddr5-6000mhz-32gb-2x16gb-cl36-cmk32gx5m2e6000z36/1047009.18457/",
+        "price": 6990.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000MHz / DDR5 / CL38 / CMH32GX5M2B6000C38",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/395538",
+        "price": 6999.0,
+        "regular_price": 6999.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 6000MHz 32GB",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-rgb-ddr5-6000mhz-32gb/1061747.18457/",
+        "price": 6999.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "KLEVV BOLT V DDR5 RAM 32 GB (2x16 GB) 6000MT/s CL30",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/klevv-bolt-v-ddr5-ram-32-gb-2x16-gb-6000mts-cl30/1122246",
+        "price": 7199.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "KLEVV FIT V DDR5 RAM 32 GB (2x16 GB) 6000MT/s CL30 (vit)",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/klevv-fit-v-ddr5-ram-32-gb-2x16-gb-6000mts-cl30-vit/1122224",
+        "price": 7199.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast 32GB (2x16GB) / 5600MHz / DDR5 / CL36 / KF556C36BBEK2-32",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/353659",
+        "price": 7249.0,
+        "regular_price": 7249.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / CMH32GX5M2E6000Z36",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/366480",
+        "price": 7249.0,
+        "regular_price": 7249.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 6000MHz 32GB",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-rgb-ddr5-6000mhz-32gb/1046232.18457/",
+        "price": 7249.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL38 / CMK32GX5M2B6000Z38",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/395542",
+        "price": 7299.0,
+        "regular_price": 7299.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "KLEVV BOLT V DDR5 RAM 32GB (2x16GB) 6000MT/s CL28",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/klevv-bolt-v-ddr5-ram-32gb-2x16gb-6000mts-cl28/1122236",
+        "price": 7299.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance DDR5 32GB (2 x 16GB)",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-ddr5-32gb-2-x-16gb/1061804.18457/",
+        "price": 7299.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL38 / CMH32GX5M2B6000Z38",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/395541",
+        "price": 7390.0,
+        "regular_price": 7390.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 32GB (2x16GB)",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-rgb-ddr5-32gb-2x16gb/1061805.18457/",
+        "price": 7390.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "KLEVV CRAS V DDR5 RAM 32 GB (2x16 GB) 6000MT/s CL30",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/klevv-cras-v-ddr5-ram-32-gb-2x16-gb-6000mts-cl30/1122250",
+        "price": 7499.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / CMK32GX5M2E6000C36",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/366478",
+        "price": 7549.0,
+        "regular_price": 7549.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / XMP / CMH32GX5M2E6000C36",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/fyndvaror/datorkomponenter/corsair-vengeance-rgb-32gb-2x16gb-6000mhz-ddr5-cl36-xmp-cmh32gx5m2e6000c36/x1047007.3038/",
+        "price": 7590.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6400Mhz / DDR5 / CL36 / CMH32GX5M2B6400C36",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/387867",
+        "price": 7699.0,
+        "regular_price": 7699.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL38 / CMK32GX5M2B6000C38",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/395537",
+        "price": 7699.0,
+        "regular_price": 7699.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance DDR5 6000MHz 32GB",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-ddr5-6000mhz-32gb/1061746.18457/",
+        "price": 7699.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL30 / CMK32GX5M2B6000C30",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/362274",
+        "price": 7749.0,
+        "regular_price": 7749.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance 32GB (2x16GB) / 6000Mhz / DDR5 / CL30 / CMK32GX5M2B6000Z30",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/366479",
+        "price": 7749.0,
+        "regular_price": 7749.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair DDR5, 6000MT/s 32GB 2x16GB DIMM, Unbuffe",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-ddr5-6000mts-32gb-2x16gb-dimm-unbuffe/1043332.18457/",
+        "price": 7749.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast 32GB (2x16GB) / 5600MHz / DDR5 / CL40 / KF556C40BBK2-32",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/348134",
+        "price": 7790.0,
+        "regular_price": 7790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston 32GB (2x16GB) DDR5 5600MHz CL40 FURY Beast",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/kingston-32gb-2x16gb-ddr5-5600mhz-cl40-fury-beast/1025956.18457/",
+        "price": 7790.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 RAM 32GB 6400Mt/s CL32",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-rgb-ddr5-ram-32gb-6400mts-cl32/877199",
+        "price": 7890.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance DDR5 RAM 32GB 6000Mt/s CL30",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-ddr5-ram-32gb-6000mts-cl30/877228",
+        "price": 7990.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 RAM 32GB 5600Mt/s CL30 (vit)",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-rgb-ddr5-ram-32gb-5600mts-cl30-vit/896471",
+        "price": 8190.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB DDR5 RAM 32GB 6000Mt/s CL30",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/corsair-vengeance-rgb-ddr5-ram-32gb-6000mts-cl30/877155",
+        "price": 8190.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast RGB 32GB (2x16GB) / 6000 Mhz / DDR5 / CL36 / KF560C36BBE2AK2-32",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/374152",
+        "price": 8249.0,
+        "regular_price": 8249.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston FURY Beast RGB 32GB (2x16GB) / 6000 Mhz / DDR5 / CL36 / KF560C36BBE2AK2-32",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/kingston-fury-beast-rgb-32gb-2x16gb-6000-mhz-ddr5-cl36-kf560c36bbe2ak2-32/1051988.18457/",
+        "price": 8249.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / CMH32GX5M2E6000C36",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/368154",
+        "price": 8490.0,
+        "regular_price": 8490.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / XMP / CMH32GX5M2E6000C36",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-vengeance-rgb-32gb-2x16gb-6000mhz-ddr5-cl36-xmp-cmh32gx5m2e6000c36/1047007.18457/",
+        "price": 8490.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast RGB 32GB (2x16GB) / 6000MHz / DDR5 / CL30 / KF560C30BBEAK2-32",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/374158",
+        "price": 8790.0,
+        "regular_price": 8790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast 32GB (2x16GB) / 6000MHz / DDR5 / CL30 / KF560C30BBEK2-32",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/374157",
+        "price": 8999.0,
+        "regular_price": 8999.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston Fury Beast DDR5 32GB 6000MHz (2x16GB) CL30",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/kingston-fury-beast-ddr5-32gb-6000mhz-2x16gb-cl30/1035927.18457/",
+        "price": 8999.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Kingston FURY Beast 32GB DDR5 RAM 6000MT/s CL30 (svart)",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/ram-minne/kingston-fury-beast-32gb-ddr5-ram-6000mts-cl30-svart/854266",
+        "price": 9422.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      }
+    ],
+    "cpu": [
+      {
+        "name": "AMD Ryzen 7 9800X3D / 8 Cores / 16 Threads / 4.7Ghz",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/376208",
+        "price": 4149.0,
+        "regular_price": 4149.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 7 9800X3D processor",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/processor-cpu/amd-ryzen-7-9800x3d-processor/861201",
+        "price": 4149.0,
+        "regular_price": 4549.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 7 9800X3D",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/processor/amd-am5-socket/amd-ryzen-7-9800x3d/1036129.19286/",
+        "price": 4149.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9900X3D / 12 Cores / 24 Threads / 4.4Ghz",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/381498",
+        "price": 5589.0,
+        "regular_price": 5589.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9900X3D",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/processor/amd-am5-socket/amd-ryzen-9-9900x3d/1053349.19286/",
+        "price": 5589.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9900X3D processor",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/processor-cpu/amd-ryzen-9-9900x3d-processor/907537",
+        "price": 5790.0,
+        "regular_price": 6028.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D processor",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/processor-cpu/amd-ryzen-9-9950x3d-processor/907538",
+        "price": 6590.0,
+        "regular_price": 6790.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D / 16 Cores / 32 Threads / 4.3Ghz",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/381499",
+        "price": 6790.0,
+        "regular_price": 6790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/processor/amd-am5-socket/amd-ryzen-9-9950x3d/1053350.19286/",
+        "price": 6790.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D2 Dual Edition / 16 Cores / 32 Threads / 5.6GHz",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/397499",
+        "price": 8989.0,
+        "regular_price": 8989.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D2 processor",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/processor-cpu/amd-ryzen-9-9950x3d2-processor/1083223",
+        "price": 8989.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "AMD Ryzen 9 9950X3D2 16C/32T 5.6GHz BOX",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/processor/amd-am5-socket/amd-ryzen-9-9950x3d2-16c32t-5-6ghz-box/1065195.19286/",
+        "price": 8989.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Asus ROG GM700 R7-9800X3D/9070XT/32/2 TB stationär dator för gaming",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/datorer-kontor/datorer/stationar-dator/asus-rog-gm700-r7-9800x3d9070xt322-tb-stationar-dator-for-gaming/1144175",
+        "price": 38990.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "PCSpecialist Ultra 1020 R9-9950X3D/64/4TB/5090 stationär dator för gaming",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/datorer-kontor/datorer/stationar-dator/pcspecialist-ultra-1020-r9-9950x3d644tb5090-stationar-dator-for-gaming/916376",
+        "price": 99990.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      }
+    ],
+    "motherboard": [
+      {
+        "name": "Gigabyte B650 EAGLE AX moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b650-eagle-ax-moderkort/868467",
+        "price": 1190.0,
+        "regular_price": 1349.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS PRIME B650-PLUS",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/353854",
+        "price": 1290.0,
+        "regular_price": 1290.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS B650-PLUS PRIME D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-b650-plus-prime-d5/1061602.19283/",
+        "price": 1290.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 EAGLE WIFI6E moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b850-eagle-wifi6e-moderkort/883826",
+        "price": 1349.0,
+        "regular_price": 1999.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B650 EAGLE AX WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/gigabyte-b650-eagle-ax-wifi-d5/1035726.19283/",
+        "price": 1349.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS B650E MAX GAMING WIFI D5",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/393375",
+        "price": 1369.0,
+        "regular_price": 1469.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF B850-PLUS Gaming Wi-Fi moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-tuf-b850-plus-gaming-wi-fi-moderkort/985573",
+        "price": 1489.0,
+        "regular_price": 1990.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING B850-PLUS WIFI",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-tuf-gaming-b850-plus-wifi/1039948.19283/",
+        "price": 1489.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B650 GAMING X AX V2 moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b650-gaming-x-ax-v2-moderkort/868468",
+        "price": 1549.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B650 GAMING X AX V2 WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/gigabyte-b650-gaming-x-ax-v2-wifi-d5/1059038.19283/",
+        "price": 1549.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF Gaming B650-PLUS WIFI Moderkort / AM5 / ATX / DDR5 / 1x PCIe 4.0/3.0 x16 / 3x M.2",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/353850",
+        "price": 1590.0,
+        "regular_price": 1799.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock B650 Steel Legend WIFI D5 (Fyndvara klass 3)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/390521",
+        "price": 1690.0,
+        "regular_price": 1690.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING B850-PLUS WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/377002",
+        "price": 1690.0,
+        "regular_price": 1989.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "GIGABYTE B650 GAMING X AX V2 Moderkort / AM5 / ATX / DDR5 / 1x PCIe 4.0 / 3x M.2",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/399620",
+        "price": 1790.0,
+        "regular_price": 1790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 EAGLE WIFI D5",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/389970",
+        "price": 1790.0,
+        "regular_price": 1790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING B850-PLUS WIFI (Fyndvara klass 2)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/392707",
+        "price": 1790.0,
+        "regular_price": 1790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte GIGAB B650E EAGLE WF6E",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/gigabyte-gigab-b650e-eagle-wf6e/1060686.19283/",
+        "price": 1790.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 EAGLE WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/gigabyte-b850-eagle-wifi-d5/1059030.19283/",
+        "price": 1790.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING B650-PLUS WIFI",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-tuf-gaming-b650-plus-wifi/1030529.19283/",
+        "price": 1799.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 AORUS ELITE WIFI7 moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b850-aorus-elite-wifi7-moderkort/898204",
+        "price": 1849.0,
+        "regular_price": 2499.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS B650E MAX GAMING WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-b650e-max-gaming-wifi-d5/1057320.19283/",
+        "price": 1869.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING B850-PLUS WIFI (Fyndvara klass 1)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/382582",
+        "price": 1890.0,
+        "regular_price": 1890.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870 Pro RS / Socket-AM5 / DDR5 / ATX / PCIe 5.0 / 2.5G LAN / USB 4 (Fyndvara klass 3)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/394196",
+        "price": 1990.0,
+        "regular_price": 1990.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS PRIME X870-P WIFI moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-prime-x870-p-wifi-moderkort/842798",
+        "price": 1990.0,
+        "regular_price": 2749.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI MPG B650 EDGE WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/358154",
+        "price": 1999.0,
+        "regular_price": 2749.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI B850 GAMING PLUS WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/377387",
+        "price": 1999.0,
+        "regular_price": 1999.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI B850 GAMING PLUS WIFI6E moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/msi-b850-gaming-plus-wifi6e-moderkort/972942",
+        "price": 2130.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "GIGAB B650E EAGLE WF6E",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/403152",
+        "price": 2190.0,
+        "regular_price": 2190.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "GigaByte X870 AORUS ELITE WIFI7 moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-x870-aorus-elite-wifi7-moderkort/868473",
+        "price": 2190.0,
+        "regular_price": 2490.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "GigaByte X870 GAMING X WIFI7 moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-x870-gaming-x-wifi7-moderkort/868472",
+        "price": 2357.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870 Pro RS / Socket-AM5 / DDR5 / ATX / PCIe 5.0 / 2.5G LAN / USB 4",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/375237",
+        "price": 2399.0,
+        "regular_price": 2399.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 A ELITE WF7 ICE moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b850-a-elite-wf7-ice-moderkort/883829",
+        "price": 2449.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX B650-A GAMING WIFI (Fyndvara klass 2)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/394207",
+        "price": 2490.0,
+        "regular_price": 2490.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870 PRO RS WIFI (Fyndvara klass 3)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/390527",
+        "price": 2490.0,
+        "regular_price": 2490.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte GIGAB B850 AORUS ELITE WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/gigabyte-gigab-b850-aorus-elite-wifi-d5/1059032.19283/",
+        "price": 2499.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI X670E GAMING PLUS WIFI (Fyndvara klass 1)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/377689",
+        "price": 2590.0,
+        "regular_price": 2590.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870 STEEL LEGEND WIFI (Fyndvara klass 1)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/397784",
+        "price": 2790.0,
+        "regular_price": 2790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX B850-A GAMING WIFI moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-rog-strix-b850-a-gaming-wifi-moderkort/884010",
+        "price": 2790.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX X870E-H GAMING WIFI7 moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-rog-strix-x870e-h-gaming-wifi7-moderkort/1121733",
+        "price": 2890.0,
+        "regular_price": 4490.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "GigaByte X870 AORUS ELITE WIFI7 ICE moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-x870-aorus-elite-wifi7-ice-moderkort/868474",
+        "price": 2948.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF Gaming X870-PLUS WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/373984",
+        "price": 2949.0,
+        "regular_price": 2949.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI X870E GAMING PLUS WIFI moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/msi-x870e-gaming-plus-wifi-moderkort/972957",
+        "price": 2950.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI B850 GAMING PLUS Wi-Fi PZ moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/msi-b850-gaming-plus-wi-fi-pz-moderkort/972967",
+        "price": 3015.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte X870E AORUS ELITE WIFI D5",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/389996",
+        "price": 3167.0,
+        "regular_price": 3167.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS TUF GAMING X870-PLUS WIFI moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-tuf-gaming-x870-plus-wifi-moderkort/842804",
+        "price": 3190.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte X870 EAGLE WIFI D5",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/399622",
+        "price": 3249.0,
+        "regular_price": 3249.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX X870-F GAMING WIFI",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-rog-strix-x870-f-gaming-wifi/1035377.0/",
+        "price": 3290.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870E NOVA WIFI (Fyndvara klass 3)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/390526",
+        "price": 3390.0,
+        "regular_price": 3390.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte B850 AORUS ELITE WF7",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/401686",
+        "price": 3399.0,
+        "regular_price": 3399.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS X870 MAX GAMING WIFI D5",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/399623",
+        "price": 3690.0,
+        "regular_price": 3690.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG Strix X870-F GAMING WIFI (Fyndvara klass 2)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/390443",
+        "price": 3690.0,
+        "regular_price": 3690.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS X870 MAX GAMING WIFI D5",
+        "source": "NetOnNet",
+        "url": "https://www.netonnet.se/art/datorkomponenter/moderkort/amd-socket-am5/asus-asus-x870-max-gaming-wifi-d5/1061544.19283/",
+        "price": 3690.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte X870E AORUS ELITE X3D moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-x870e-aorus-elite-x3d-moderkort/1027478",
+        "price": 3699.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASRock X870E NOVA WIFI (Fyndvara klass 1)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/381725",
+        "price": 3790.0,
+        "regular_price": 3790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX B850-I GAMING WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/377001",
+        "price": 3790.0,
+        "regular_price": 3790.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "Gigabyte X870E AERO X3D WOOD moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-x870e-aero-x3d-wood-moderkort/1027481",
+        "price": 3990.0,
+        "regular_price": 4890.0,
+        "on_sale": true,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG Strix X870-F GAMING WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/373982",
+        "price": 4090.0,
+        "regular_price": 4090.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX X870-F GAMING WIFI moderkort",
+        "source": "Elgiganten",
+        "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/asus-rog-strix-x870-f-gaming-wifi-moderkort/842805",
+        "price": 4090.0,
+        "regular_price": null,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "MSI MPG X670E CARBON WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/353282",
+        "price": 4199.0,
+        "regular_price": 4199.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG STRIX B850-E GAMING WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/376998",
+        "price": 4780.0,
+        "regular_price": 4780.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG CROSSHAIR X670E HERO (Fyndvara klass 3)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/378158",
+        "price": 6390.0,
+        "regular_price": 6390.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG Crosshair X870E Hero (Fyndvara klass 1)",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/393624",
+        "price": 6390.0,
+        "regular_price": 6390.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ROG Crosshair X870E Hero",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/373979",
+        "price": 6699.0,
+        "regular_price": 6699.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      },
+      {
+        "name": "ASUS ProArt X870E-CREATOR WIFI",
+        "source": "Webhallen",
+        "url": "https://www.webhallen.com/se/product/373981",
+        "price": 7999.0,
+        "regular_price": 7999.0,
+        "on_sale": false,
+        "is_new_low": false,
+        "checked_at": "2026-11-27T20:44:35.084335+00:00"
+      }
+    ]
+  }
+}
