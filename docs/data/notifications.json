@@ -1,5 +1,53 @@
 [
   {
+    "name": "ASUS TUF GAMING B850-PLUS WIFI",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/377002",
+    "price": 1690.0,
+    "regular_price": 1989.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-27T22:51:40.589411+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/377002|2026-11-27T22:51:40.589411+00:00"
+  },
+  {
+    "name": "ASUS B650E MAX GAMING WIFI D5",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/393375",
+    "price": 1369.0,
+    "regular_price": 1469.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-27T22:51:40.589411+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/393375|2026-11-27T22:51:40.589411+00:00"
+  },
+  {
+    "name": "ASUS TUF Gaming B650-PLUS WIFI Moderkort / AM5 / ATX / DDR5 / 1x PCIe 4.0/3.0 x16 / 3x M.2",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/353850",
+    "price": 1590.0,
+    "regular_price": 1799.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-27T22:51:40.589411+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/353850|2026-11-27T22:51:40.589411+00:00"
+  },
+  {
+    "name": "MSI MPG B650 EDGE WIFI",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/358154",
+    "price": 1999.0,
+    "regular_price": 2749.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-27T22:51:40.589411+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/358154|2026-11-27T22:51:40.589411+00:00"
+  },
+  {
     "name": "Gigabyte B850 AORUS ELITE WIFI7 moderkort",
     "source": "Elgiganten",
     "url": "https://www.elgiganten.se/product/gaming/datorkomponenter/moderkort/gigabyte-b850-aorus-elite-wifi7-moderkort/898204",
