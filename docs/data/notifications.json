@@ -1,5 +1,53 @@
 [
   {
+    "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL36 / XMP / CMH32GX5M2E6000C36",
+    "source": "NetOnNet",
+    "url": "https://www.netonnet.se/art/fyndvaror/datorkomponenter/corsair-vengeance-rgb-32gb-2x16gb-6000mhz-ddr5-cl36-xmp-cmh32gx5m2e6000c36/x1047007.3038/",
+    "price": 6830.0,
+    "regular_price": null,
+    "on_sale": false,
+    "is_new_low": true,
+    "checked_at": "2026-11-30T08:35:06.856379+00:00",
+    "category": "ram",
+    "id": "https://www.netonnet.se/art/fyndvaror/datorkomponenter/corsair-vengeance-rgb-32gb-2x16gb-6000mhz-ddr5-cl36-xmp-cmh32gx5m2e6000c36/x1047007.3038/|2026-11-30T08:35:06.856379+00:00"
+  },
+  {
+    "name": "ASUS TUF GAMING B850-PLUS WIFI",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/377002",
+    "price": 1690.0,
+    "regular_price": 1989.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-30T08:35:06.856379+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/377002|2026-11-30T08:35:06.856379+00:00"
+  },
+  {
+    "name": "ASUS B650E MAX GAMING WIFI D5",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/393375",
+    "price": 1369.0,
+    "regular_price": 1469.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-30T08:35:06.856379+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/393375|2026-11-30T08:35:06.856379+00:00"
+  },
+  {
+    "name": "ASUS TUF Gaming B650-PLUS WIFI Moderkort / AM5 / ATX / DDR5 / 1x PCIe 4.0/3.0 x16 / 3x M.2",
+    "source": "Webhallen",
+    "url": "https://www.webhallen.com/se/product/353850",
+    "price": 1590.0,
+    "regular_price": 1799.0,
+    "on_sale": true,
+    "is_new_low": false,
+    "checked_at": "2026-11-30T08:35:06.856379+00:00",
+    "category": "motherboard",
+    "id": "https://www.webhallen.com/se/product/353850|2026-11-30T08:35:06.856379+00:00"
+  },
+  {
     "name": "ASUS TUF GAMING B850-PLUS WIFI",
     "source": "Webhallen",
     "url": "https://www.webhallen.com/se/product/377002",
