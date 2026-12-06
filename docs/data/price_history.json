@@ -618,5 +618,10 @@
     "lowest_price": 3890.0,
     "name": "AMD Ryzen 7 9800X3D / 8 Cores / 16 Threads / 4.7Ghz (Fyndvara klass 1)",
     "first_seen": "2026-12-05T08:14:32.600068+00:00"
+  },
+  "https://www.webhallen.com/se/product/370713": {
+    "lowest_price": 2990.0,
+    "name": "MSI MAG X670E TOMAHAWK WIFI",
+    "first_seen": "2026-12-06T08:12:01.942861+00:00"
   }
 }
