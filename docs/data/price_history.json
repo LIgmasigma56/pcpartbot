@@ -155,7 +155,7 @@
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/403152": {
-    "lowest_price": 2190.0,
+    "lowest_price": 1899.0,
     "name": "GIGAB B650E EAGLE WF6E",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
@@ -190,7 +190,7 @@
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/373979": {
-    "lowest_price": 6699.0,
+    "lowest_price": 6575.0,
     "name": "ASUS ROG Crosshair X870E Hero",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
@@ -215,7 +215,7 @@
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/399622": {
-    "lowest_price": 3249.0,
+    "lowest_price": 2990.0,
     "name": "Gigabyte X870 EAGLE WIFI D5",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
@@ -245,7 +245,7 @@
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/393624": {
-    "lowest_price": 6390.0,
+    "lowest_price": 6190.0,
     "name": "ASUS ROG Crosshair X870E Hero (Fyndvara klass 1)",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
@@ -265,12 +265,12 @@
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/376998": {
-    "lowest_price": 4780.0,
+    "lowest_price": 4529.0,
     "name": "ASUS ROG STRIX B850-E GAMING WIFI",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
   "https://www.webhallen.com/se/product/401686": {
-    "lowest_price": 3399.0,
+    "lowest_price": 2599.0,
     "name": "Gigabyte B850 AORUS ELITE WF7",
     "first_seen": "2026-11-27T20:44:35.084335+00:00"
   },
@@ -623,5 +623,35 @@
     "lowest_price": 2990.0,
     "name": "MSI MAG X670E TOMAHAWK WIFI",
     "first_seen": "2026-12-06T08:12:01.942861+00:00"
+  },
+  "https://www.webhallen.com/se/product/381656": {
+    "lowest_price": 1290.0,
+    "name": "Gigabyte B650 EAGLE AX WIFI D5 (Fyndvara klass 1)",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
+  },
+  "https://www.webhallen.com/se/product/382243": {
+    "lowest_price": 1190.0,
+    "name": "Gigabyte B650 EAGLE AX WIFI D5 (Fyndvara klass 2)",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
+  },
+  "https://www.webhallen.com/se/product/401418": {
+    "lowest_price": 2090.0,
+    "name": "ASUS ROG STRIX B650E-I GAMING WIFI (Fyndvara klass 3)",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
+  },
+  "https://www.webhallen.com/se/product/402463": {
+    "lowest_price": 3090.0,
+    "name": "ASRock X870 RIPTIDE WIFI (Fyndvara klass 2)",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
+  },
+  "https://www.webhallen.com/se/product/402240": {
+    "lowest_price": 6790.0,
+    "name": "ASUS ProArt X870E-CREATOR WIFI (Fyndvara klass 3)",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
+  },
+  "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/corsair-veng-ddr5-6000-32gb-2x16-z38-blk/1067573.18457/": {
+    "lowest_price": 9999.0,
+    "name": "Corsair Veng DDR5 6000 32GB 2x16 Z38 BLK",
+    "first_seen": "2026-12-11T08:51:38.188228+00:00"
   }
 }
