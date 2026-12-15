@@ -663,5 +663,10 @@
     "lowest_price": 7490.0,
     "name": "Corsair Vengeance 32GB (2x16GB) / 5600MHz / DDR5 / CMK32GX5M2B5600C36",
     "first_seen": "2026-12-12T08:40:30.496521+00:00"
+  },
+  "https://www.webhallen.com/se/product/403129": {
+    "lowest_price": 7990.0,
+    "name": "Corsair Vengeance RGB (2x16GB) / 6000MHz / DDR5 / CL40 / CMH32GX5M2F6000Z36",
+    "first_seen": "2026-12-15T08:56:16.982502+00:00"
   }
 }
