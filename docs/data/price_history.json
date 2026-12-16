@@ -668,5 +668,15 @@
     "lowest_price": 7990.0,
     "name": "Corsair Vengeance RGB (2x16GB) / 6000MHz / DDR5 / CL40 / CMH32GX5M2F6000Z36",
     "first_seen": "2026-12-15T08:56:16.982502+00:00"
+  },
+  "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/kingston-fury-beast-ddr5-32gb-dimm-5600mhz-2x16gb-kf556c36bbek2-32/1030659.0/": {
+    "lowest_price": 8399.0,
+    "name": "Kingston Fury Beast DDR5 32GB DIMM 5600MHz (2x16GB) (KF556C36BBEK2-32)",
+    "first_seen": "2026-12-16T07:49:54.804212+00:00"
+  },
+  "https://www.netonnet.se/art/datorkomponenter/ram-minne/ddr5/kingston-fury-beast-rgb-32gb-2x16gb-6000mhz-ddr5-cl30-kf560c30bbeak2-32/1049276.0/": {
+    "lowest_price": 8990.0,
+    "name": "Kingston Fury Beast RGB 32GB (2x16GB) / 6000MHz / DDR5 / CL30 / KF560C30BBEAK2-32",
+    "first_seen": "2026-12-16T07:49:54.804212+00:00"
   }
 }
