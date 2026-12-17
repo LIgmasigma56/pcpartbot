@@ -678,5 +678,20 @@
     "lowest_price": 8990.0,
     "name": "Kingston Fury Beast RGB 32GB (2x16GB) / 6000MHz / DDR5 / CL30 / KF560C30BBEAK2-32",
     "first_seen": "2026-12-16T07:49:54.804212+00:00"
+  },
+  "https://www.webhallen.com/se/product/359660": {
+    "lowest_price": 6299.0,
+    "name": "Corsair Vengeance RGB 32GB (2x16GB) / 6000Mhz / DDR5 / CL30 / CMH32GX5M2B6000Z30K",
+    "first_seen": "2026-12-17T07:50:27.916822+00:00"
+  },
+  "https://www.webhallen.com/se/product/386692": {
+    "lowest_price": 8490.0,
+    "name": "Kingston Fury Beast RGB 32GB (2x16GB) / 6000MHz / DDR5 / CL30 / KF560C30BBEAK2-32 (Fyndvara klass 1)",
+    "first_seen": "2026-12-17T07:50:27.916822+00:00"
+  },
+  "https://www.webhallen.com/se/product/373983": {
+    "lowest_price": 2999.0,
+    "name": "ASUS ROG Strix X870-A Gaming WIFI",
+    "first_seen": "2026-12-17T07:50:27.916822+00:00"
   }
 }
