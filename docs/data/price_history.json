@@ -693,5 +693,15 @@
     "lowest_price": 2999.0,
     "name": "ASUS ROG Strix X870-A Gaming WIFI",
     "first_seen": "2026-12-17T07:50:27.916822+00:00"
+  },
+  "https://www.webhallen.com/se/product/386016": {
+    "lowest_price": 1590.0,
+    "name": "ASUS TUF Gaming B650-PLUS WIFI Moderkort / AM5 / ATX / DDR5 / 1x PCIe 4.0/3.0 x16 / 3x M.2 (Fyndvara klass 2)",
+    "first_seen": "2026-12-24T07:57:51.563206+00:00"
+  },
+  "https://www.webhallen.com/se/product/387777": {
+    "lowest_price": 2790.0,
+    "name": "ASUS TUF Gaming X870-PLUS WIFI (Fyndvara klass 1)",
+    "first_seen": "2026-12-24T07:57:51.563206+00:00"
   }
 }
